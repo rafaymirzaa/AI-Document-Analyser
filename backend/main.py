@@ -51,8 +51,18 @@ async def question(request: Query):
         messages=[
             {
                 "role": "system",
-                "content": "Answer ONLY using the provided context. If the answer is not in the context, say you don't know."
-            },
+                "content": """
+Answer ONLY using the provided context.
+
+Format your answer using:
+- Markdown
+- Use headings (##)
+- Use bullet points when needed
+- Use bold for key terms
+
+If the answer is not in the context, say you don't know.
+"""
+                },
             {
                 "role": "user",
                 "content": f"Context:\n{context}\n\nQuestion:\n{query}"
