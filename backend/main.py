@@ -24,7 +24,7 @@ store = {
     "chunks": None
 }
 
-@app.post("/upload/")
+@app.post("/upload")
 async def uploadFile(file:UploadFile):
 
     content = await file.read()    
@@ -38,7 +38,7 @@ async def uploadFile(file:UploadFile):
     
     return {"message": "PDF processed", "chunks": len(chunks)}
 
-@app.post("/ask/")
+@app.post("/ask")
 async def question(request: Query):
 
     query = request.question
