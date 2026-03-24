@@ -5,7 +5,7 @@ import ChatComposer from './components/ChatComposer'
 import { askQuestion, uploadDocument } from './lib/api'
 
 function makeId() {
-  return crypto.randomUUID?.() ?? `${Date.now()}-${Math.random().toString(16).slice(2)}`
+  return globalThis.crypto?.randomUUID?.() ?? `${Date.now()}-${Math.random().toString(16).slice(2)}`
 }
 
 export default function App() {
