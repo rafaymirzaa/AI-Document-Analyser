@@ -67,8 +67,8 @@ export default function App() {
   }
 
   return (
-    <div className="h-screen w-screen bg-zinc-950">
-      <div className="flex h-full">
+    <div className="h-screen w-screen bg-zinc-950 text-zinc-100">
+      <div className="flex h-full overflow-hidden">
         <Sidebar
           documents={documents}
           selectedId={selectedDocId}
@@ -77,7 +77,7 @@ export default function App() {
           isUploading={isUploading}
         />
 
-        <main className="flex min-w-0 flex-1 flex-col">
+        <main className="relative flex min-w-0 flex-1 flex-col">
           <header className="border-b border-white/10 bg-zinc-950/40 backdrop-blur">
             <div className="mx-auto flex w-full max-w-4xl items-center justify-between gap-4 px-4 py-4">
               <div className="min-w-0">
